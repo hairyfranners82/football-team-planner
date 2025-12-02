@@ -1,0 +1,12 @@
+flask
+pandas
+numpy
+openpyxl
+gunicorn
+flask
+gunicorn
+numpy
+openpyxl
+pandas
+qrcode
+pillow
